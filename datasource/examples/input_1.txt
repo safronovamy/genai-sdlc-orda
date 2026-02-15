@@ -1,0 +1,4 @@
+We need a feature that allows users to reset their password.
+Currently, if a user forgets the password, they have to contact support.
+We want a self-service solution that works via email.
+Security is important.
